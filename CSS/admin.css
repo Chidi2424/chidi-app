@@ -1,0 +1,107 @@
+:root{
+  --bg:#f5f7fb;
+  --card:#ffffff;
+  --muted:#6b7280;
+  --accent:#3b82f6;
+  --danger:#ef4444;
+  --radius:10px;
+  --gap:16px;
+  font-family: 'Poppins', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+}
+
+.admin-hero{
+  position:relative;
+  min-height:100vh;
+  /* blurred, low-opacity background image with subtle gradient overlay */
+  background-image: linear-gradient(rgba(245, 236, 236, 0.86), rgba(250, 253, 255, 0.931)), url('../img/futo-2.jpeg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Add a pseudo-element for an extra blur layer without affecting children */
+.admin-hero::before{
+  content: "";
+  position:absolute;
+  inset:0;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  background: rgba(255, 253, 253, 0.709); /* further mute the image */
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Ensure main content sits above the blurred background */
+.admin-hero > *{ position:relative; z-index:1; }
+
+/* Give the nav a subtle translucent backdrop so links remain readable */
+.nav-grid{
+  background: rgba(235, 229, 229, 0.66);
+  border-radius: 8px;
+  padding: 1rem 6vw;
+}
+
+main{ max-width:1100px; margin:20px auto; padding:20px; }
+
+/* Forms */
+form{ background: var(--card); padding:18px; border-radius:12px; box-shadow:0 6px 20px rgba(16,24,40,0.06); margin-bottom:18px; }
+form input, form textarea, form select{ width:100%; padding:10px 12px; margin:6px 0 12px 0; border-radius:8px; border:1px solid #e6eef8; background:#fbfcfe; box-sizing:border-box; }
+form button{ background:var(--accent); color:white; padding:10px 14px; border-radius:8px; border:none; cursor:pointer; font-weight:600; }
+form button:hover{ transform:translateY(-1px); box-shadow:0 6px 18px rgba(59,130,246,0.18); }
+
+/* Grid for form + list: form on top, list below */
+.section-content{ display:flex; flex-direction:column; gap:var(--gap); }
+
+/* List of cards */
+.list-grid{ display:grid; grid-template-columns: repeat(auto-fill, minmax(280px,1fr)); gap:16px; }
+.card{ background:var(--card); padding:14px; border-radius:10px; box-shadow:0 6px 20px rgba(16,24,40,0.04); transition: transform .12s ease, box-shadow .12s ease; }
+.card:hover{ transform:translateY(-6px); box-shadow:0 18px 40px rgba(2,6,23,0.08); }
+.card h3{ margin:0 0 6px 0; font-size:1.05rem; }
+.card small{ color:var(--muted); display:block; margin-bottom:8px; }
+.card p{ color:#111827; margin:0 0 10px 0; }
+
+.admin-actions{ display:flex; gap:8px; margin-top:10px; }
+.admin-actions button{ padding:8px 10px; border-radius:8px; border:none; cursor:pointer; font-weight:600; }
+.edit-ann, .edit-ev{ background:#10b981; color:white; }
+.del-ann, .del-ev{ background:var(--danger); color:white; }
+
+.toggle-payload{ background:transparent; border:1px dashed #d1d5db; padding:6px 8px; border-radius:8px; cursor:pointer; color:var(--muted); }
+.raw-payload{ font-family:monospace; font-size:0.85rem; white-space:pre-wrap; }
+
+/* Responsive tweaks */
+@media (max-width:700px){
+  main{ padding:12px; }
+  .list-grid{ grid-template-columns: 1fr; }
+}
+
+/* admin nav uses default styles from styles.css - no overrides here */
+
+/* Contrast fixes for admin dashboard (ensure visibility on light admin background) */
+.nav-grid {
+  background: rgba(255,255,255,0.0); /* keep transparent but allow contrast control via text color */
+}
+
+.admin-nav li a {
+  color: #0f172a !important; /* deep slate for strong contrast */
+  text-shadow: none !important;
+}
+
+.menu-icon, .menu-toggle, .menu-toggle-admin {
+  color: #0f172a !important;
+}
+
+.Topic {
+  color: #0f172a !important;
+  text-shadow: none !important;
+}
+
+/* Ensure form fields show dark text on the light admin background */
+form input, form textarea, form select {
+  color: #0f172a !important;
+}
+
+/* Placeholders muted but readable */
+form ::placeholder {
+  color: #6b7280;
+  opacity: 1;
+}

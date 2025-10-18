@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="CSS/general.css" />
+    <link rel="stylesheet" href="CSS/style.css" />
+    <link rel="stylesheet" href="./CSS/media-queries.css" />
+    <link rel="stylesheet" href="./CSS/event.css" />
+    <link rel="stylesheet" href="./CSS/announcement.css" />
+    <link rel="stylesheet" href="./CSS/archive.css" />
+    <title>Student Information Board</title>
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+    ></script>
+  </head>
+  <body>
+    <!-- NAV & HERO START -->
+    <div class="home-hero">
+      <header>
+        <div class="top-admin top-hero">
+          <nav class="nav-grid">
+            <!-- Department Logo & Title -->
+            <div class="department">
+              <figure>
+                <img
+                  src="img/IMG-20250905-WA0137-removebg-preview (1).png"
+                  alt="Futo logo"
+                  class="futo-logo"
+                />
+              </figure>
+              <div>
+                <p class="Topic" id="top">Department of Computer Science</p>
+              </div>
+            </div>
+
+            <!-- Hamburger Button -->
+            <div class="menu-toggle" id="menu-toggle">
+              <ion-icon name="menu-outline" class="menu-icon"></ion-icon>
+            </div>
+
+            <!-- Nav Links -->
+            <ul class="admin-nav" id="nav-links">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="#events">Events</a></li>
+              <li><a href="#announcements">Announcement</a></li>
+
+              <li><a href="admin-dashboard.html">Admin Login</a></li>
+            </ul>
+          </nav>
+        </div>
+
+        <!-- Hero Text Section -->
+        <div class="title-con">
+          <h1 class="h1 home-h1">
+            Stay Connected With Your<br />Academic Community
+          </h1>
+          <p class="home-p1">
+            Get the latest announcements, upcoming events and important updates
+            from the Computer Science Website
+          </p>
+        </div>
+      </header>
+    </div>
+    <!-- NAV & HERO END-->
+
+    <main>
+      <!-- EVENTS CONTAINER START -->
+      <section class="events con-gap" id="events">
+         <div id="events-list"></div><!--This is where I want my events to show up-->
+        <div class="container">
+          <h2 id="events" class="secondary-h2">Upcoming Events</h2>
+          <div class="grid grid-tempt-col-3 event-grid">
+            <!-- Event Card 1 -->
+            <div class="event-card">
+              <img
+                src="img/alumni.jpeg"
+                alt="Departmental Seminar"
+                class="event-img"
+              />
+              <div class="event-content">
+                <h3 class="event-title">Departmental Seminar</h3>
+                <div class="span">
+                  <ion-icon class="event-icon" name="calendar"></ion-icon>
+                  <span>Oct 25, 2025</span>
+                </div>
+                <div class="span">
+                  <ion-icon class="event-icon" name="time-outline"></ion-icon>
+                  <span>10:00 AM – 2:00 PM</span>
+                </div>
+                <div class="span">
+                  <ion-icon class="event-icon" name="location-outline"></ion-icon>
+                  <span>ICT Auditorium, FUTO</span>
+                </div>
+                <p class="event-description">
+                  Join us for a seminar on emerging web technologies. Learn how
+                  to build modern, efficient web applications with hands-on
+                  sessions.
+                </p>
+                
+              </div>
+            </div>
+
+            <!-- Event Card 2 -->
+            <div class="event-card">
+              <img src="img/corhort.jpeg" alt="Hackathon" class="event-img" />
+              <div class="event-content">
+                <h3 class="event-title">Student Hackathon</h3>
+                <div class="span">
+                  <ion-icon class="event-icon" name="calendar"></ion-icon>
+                  <span>Nov 12, 2025</span>
+                </div>
+                <div class="span">
+                  <ion-icon class="event-icon" name="time-outline"></ion-icon>
+                  <span>9:00 AM – 6:00 PM</span>
+                </div>
+                <div class="span">
+                  <ion-icon class="event-icon" name="location-outline"></ion-icon>
+                  <span>Software Lab 2, SEET Building</span>
+                </div>
+                <p class="event-description">
+                  Compete with top coders across departments. Collaborate,
+                  innovate, and showcase your creative problem-solving skills.
+                </p>
+                
+              </div>
+            </div>
+
+            <!-- Event Card 3 -->
+            <div class="event-card">
+              <img src="img/web.jpeg" alt="Tech Meetup" class="event-img" />
+              <div class="event-content">
+                <h3 class="event-title">Tech Meetup 2025</h3>
+                <div class="span">
+                  <ion-icon class="event-icon" name="calendar"></ion-icon>
+                  <span>Dec 5, 2025</span>
+                </div>
+                <div class="span">
+                  <ion-icon class="event-icon" name="time-outline"></ion-icon>
+                  <span>11:00 AM – 3:00 PM</span>
+                </div>
+                <div class="span">
+                  <ion-icon class="event-icon" name="location-outline"></ion-icon>
+                  <span>FUTO Main Auditorium</span>
+                </div>
+                <p class="event-description">
+                  Network with tech professionals, alumni, and mentors. Explore
+                  insights on startups, AI, and blockchain trends.
+                </p>
+                
+              </div>
+            </div>
+          </div>
+
+
+        </div>
+      </section>
+
+      <!-- EVENTS CONTAINER END -->
+
+
+      
+
+      <!-- ANNOUNCEMENTS CONTAINER START -->
+        
+      <section class="announcements con-gap" id="announcements">
+        <div id="announcements-list"></div><!--This is where I want my announcements to show up-->
+        <div class="container">
+          <h2 class="secondary-h2">Latest Announcements</h2>
+          </div>
+
+          <div class="grid grid-tempt-col-3 announcement-grid">
+            <!-- Announcement Card 1 -->
+            <div class="Latest">
+              <h3 class="announcement-title">New Semester Registration</h3>
+              <span>October 15, 2025</span>
+              <p class="announcement-text">
+                The portal is now open for 2025/2026 first semester course
+                registration. Students are advised to complete registration
+                before the deadline.
+              </p>
+              <a href="#" class="event-link">Read More</a>
+            </div>
+
+            <!-- Announcement Card 2 -->
+            <div class="Latest">
+              <h3 class="announcement-title">Departmental Orientation</h3>
+              <span>October 20, 2025</span>
+              <p class="announcement-text">
+                All newly admitted students are invited to the departmental
+                orientation holding at the ICT Auditorium by 10 AM. Attendance
+                is compulsory.
+              </p>
+              <a href="#" class="event-link">Read More</a>
+            </div>
+
+            <!-- Announcement Card 3 -->
+            <div class="Latest">
+              <h3 class="announcement-title">Project Defense Date</h3>
+              <span>November 5, 2025</span>
+              <p class="announcement-text">
+                Final year students should note that project defense has been
+                scheduled for the first week of November. Group allocations will
+                be released soon.
+              </p>
+              <a href="#" class="event-link">Read More</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ANNOUNCEMENTS CONTAINER END -->
+
+            <!-- ARCHIVE CONTAINER -->
+      <div class="archive-toggle">
+        <ion-icon
+          name="folder-open-outline"
+          class="archive-icon"
+            ></ion-icon>
+            <p>View Archives</p>
+      </div>
+
+
+      <!-- ARCHIVE CONTAINER START -->
+  
+      <!-- ARCHIVES SECTION START -->
+      <section class="archives con-gap hidden" id="archives">
+        <div id="archive-list"></div> <!--This is where I want my archives to show up-->
+        <div class="container">
+          <h2 class="secondary-h2">Archives</h2>
+
+          <!-- FILTER BAR -->
+          <div class="archive-filter">
+            <div class="filter-buttons">
+              <button class="filter-btn active" data-type="all">All</button>
+              <button class="filter-btn" data-type="announcement">
+                Announcements
+              </button>
+              <button class="filter-btn" data-type="event">Events</button>
+            </div>
+
+            <div class="filter-date">
+              <label for="filter-date-input">Filter by Date:</label>
+              <input type="date" id="filter-date-input" class="date-input" />
+            </div>
+          </div>
+
+          <!-- ARCHIVE GRID -->
+          <div class="grid grid-tempt-col-3 archive-grid">
+            <div
+              class="archive-card"
+              data-type="announcement"
+              data-date="2025-09-15"
+            >
+              <h3 class="archive-title">Semester Result Upload</h3>
+              <span>September 15, 2025 • Announcement</span>
+              <p class="archive-text">
+                The department has completed uploading all student results for
+                the 2024/2025 session. Visit the student portal to check your
+                grades.
+              </p>
+              <a href="#" class="event-link">Read More</a>
+            </div>
+
+            <div class="archive-card" data-type="event" data-date="2025-08-21">
+              <h3 class="archive-title">AI Workshop Recap</h3>
+              <span>August 21, 2025 • Event</span>
+              <p class="archive-text">
+                The AI and Data Science Workshop held last August was a success,
+                featuring speakers from Microsoft and Google Africa.
+              </p>
+              <a href="#" class="event-link">Read More</a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- ARCHIVES SECTION END -->
+
+
+      <!-- ARCHIVE CONTAINER END -->
+
+
+
+
+
+      <!-- FOOTER START -->
+      <footer>
+        <div class="footer">
+          <div class="footer-top">
+            <div class="department">
+              <figure>
+                <img
+                  src="img/IMG-20250905-WA0137-removebg-preview (1).png"
+                  alt="Futo logo"
+                  class="futo-logo"
+                />
+              </figure>
+
+              <p class="fed">Federal University of <br />Technology Owerri</p>
+            </div>
+
+            <div class="icon-box">
+              <ion-icon name="mail-outline" class="icon"></ion-icon>
+              <a href="mailto:info@futo.edu.ng"> info@futo.edu.ng</a>
+            </div>
+            <div class="icon-box">
+              <ion-icon name="call-outline" class="icon"></ion-icon>
+              <a href="tel:+2348067153799"> +2348067153799</a>
+            </div>
+            <div class="icon-box">
+              <ion-icon name="home-outline" class="icon"></ion-icon>
+              <address>1526, PMB, Owerri, Ihiagwa</address>
+            </div>
+          </div>
+          <div class="footer-gap">
+            <a href="#top">Home</a>
+            <a href="#events">Event</a>
+            <a href="#announcements">Announcement</a>
+            <a href="admin-dashboard.html">Admin Login</a>
+          </div>
+        </div>
+        <div class="footer-lst">
+          <p>
+            &copy 2025 All Rights Reserved. Federal University of Technology
+            Owerri
+          </p>
+        </div>
+      </footer>
+      <!-- FOOTER END -->
+    </main>
+
+  <script src="./js/app.js"></script>
+  </body>
+</html>

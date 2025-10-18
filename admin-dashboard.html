@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSC Dept Admin Dashboard</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="CSS/general.css" />
+    <link rel="stylesheet" href="CSS/style.css" />
+    <link rel="stylesheet" href="./CSS/admin.css" />
+    <link rel="stylesheet" href="./CSS/media-queries.css" />
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+    ></script>
+  </head>
+  <body>
+    <div class="admin-hero">
+      <header class="top-admin">
+        <nav class="nav-grid">
+          <div class="department">
+            <figure>
+              <img
+                src="img/IMG-20250905-WA0137-removebg-preview (1).png"
+                alt="Futo logo"
+                class="futo-logo"
+              />
+            </figure>
+            <div>
+              <p class="Topic">Department of Computer Science</p>
+            </div>
+          </div>
+
+          <!-- Hamburger Button -->
+          <div class="menu-toggle" id="menu-toggle">
+            <ion-icon name="menu-outline" class="menu-icon"></ion-icon>
+          </div>
+
+          <!-- nav links -->
+          <ul class="admin-nav" id="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#events">Events</a></li>
+            <li><a href="index.html#announcement">Announcement</a></li>
+            <li><a href="admin-dashboard.html">Admin Login</a></li>
+          </ul>
+        </nav>
+      </header>
+
+      <div id="login-section" class="centered">
+        <h2>Admin Login</h2>
+        <form id="login-form">
+          <input type="text" id="username" placeholder="Username" required />
+          <input
+            type="password"
+            id="password"
+            placeholder="Password"
+            required
+          />
+          <button type="submit">Login</button>
+          <div id="login-error" class="error"></div>
+        </form>
+      </div>
+
+      <div id="dashboard-section" style="display: none">
+        <nav id="ad-nav-board">
+          <!-- Hamburger Button -->
+          <div class="menu-toggle-admin" id="menu-toggle-admin"></div>
+          <ul>
+            <!-- second nav buttons for admin only -->
+            <li><a href="#" id="nav-announcements">Announcements</a></li>
+            <li><a href="#" id="nav-events">Events</a></li>
+            <li><a href="#" id="nav-archive">Archive</a></li>
+            <li><a href="#" id="logout-btn">Logout</a></li>
+          </ul>
+        </nav>
+
+        <!-- admin containers are placed inside each section (below forms) -->
+        <!-- <div id="breadcrumb"></div> -->
+        <main>
+          <section id="announcements-section" style="display: none">
+            <h2>Announcements</h2>
+            <div class="section-content">
+              <form id="announcement-form">
+                <input
+                  type="text"
+                  id="announcement-title"
+                  placeholder="Title"
+                  required
+                />
+                <textarea
+                  id="announcement-body"
+                  placeholder="Body"
+                  required
+                ></textarea>
+                <select id="announcement-category">
+                  <option value="Exams">Exams</option>
+                  <option value="General Notices">General Notices</option>
+                  <option value="Events">Events</option>
+                </select>
+                <button type="submit">Create Announcement</button>
+              </form>
+
+              <div
+                id="admin-announcements-list"
+                class="list-grid"
+                aria-live="polite"
+              ></div>
+            </div>
+          </section>
+          <section id="events-section" style="display: none">
+            <h2>Events Calendar</h2>
+            <div class="section-content">
+              <form id="event-form">
+                <input
+                  type="text"
+                  id="event-title"
+                  placeholder="Event Title"
+                  required
+                />
+                <input type="date" id="event-date" required />
+                <input type="time" id="event-time" required />
+                <input
+                  type="text"
+                  id="event-venue"
+                  placeholder="Venue"
+                  required
+                />
+                <textarea
+                  id="event-description"
+                  placeholder="Description"
+                  required
+                ></textarea>
+                <button type="submit">Add Event</button>
+              </form>
+
+              <div
+                id="admin-events-list"
+                class="list-grid"
+                aria-live="polite"
+              ></div>
+            </div>
+          </section>
+          <section id="archive-section" style="display: none">
+            <h2>Archive</h2>
+            <div class="section-content">
+              <input
+                type="text"
+                id="archive-search"
+                placeholder="Search archive..."
+              />
+              <div
+                id="admin-archive-list"
+                class="list-grid"
+                aria-live="polite"
+              ></div>
+            </div>
+          </section>
+        </main>
+      </div>
+      <footer>
+        <div class="footer">
+          <div class="footer-top">
+            <div class="department">
+              <figure>
+                <img
+                  src="img/IMG-20250905-WA0137-removebg-preview (1).png"
+                  alt="Futo logo"
+                  class="futo-logo"
+                />
+              </figure>
+
+              <p class="fed">Federal University of <br />Technology Owerri</p>
+            </div>
+
+            <div class="icon-box">
+              <ion-icon name="mail-outline" class="icon"></ion-icon>
+              <a href="mailto:info@futo.edu.ng"> info@futo.edu.ng</a>
+            </div>
+            <div class="icon-box">
+              <ion-icon name="call-outline" class="icon"></ion-icon>
+              <a href="tel:+2348067153799"> +2348067153799</a>
+            </div>
+            <div class="icon-box">
+              <ion-icon name="home-outline" class="icon"></ion-icon>
+              <address>1526, PMB, Owerri, Ihiagwa</address>
+            </div>
+          </div>
+          <div class="footer-gap">
+            <a href="index.html#top">Home</a>
+            <a href="index.html#events">Event</a>
+            <a href="index.html#announcements">Announcement</a>
+            <a href="admin-dashboard.html">Admin Login</a>
+          </div>
+        </div>
+        <div class="footer-lst">
+          <p>
+            &copy 2025 All Rights Reserved. Federal University of Technology
+            Owerri
+          </p>
+        </div>
+      </footer>
+      <script src="admin-dashboard.js"></script>
+      <script src="./js/app.js"></script>
+    </div>
+  </body>
+</html>
